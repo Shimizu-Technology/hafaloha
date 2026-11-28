@@ -317,5 +317,5 @@ Summary:
 
 ---
 
-**Need help?** Ask Leon (shimizutechnology@gmail.com)
+**Need help?** Ask Leon (leon@shimizu-technology.com)
 

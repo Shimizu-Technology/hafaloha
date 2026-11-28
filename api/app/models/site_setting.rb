@@ -28,7 +28,7 @@ class SiteSetting < ApplicationRecord
       acai_gallery_show_image_a: true,
       acai_gallery_show_image_b: true,
       sms_new_order_alert: false,
-      order_notification_emails: [ "shimizutechnology@gmail.com" ],
+      order_notification_emails: [ "admin@shimizu-technology.com" ],
       shipping_origin_address: {
         company: "Hafaloha",
         street1: "215 Rojas Street",
