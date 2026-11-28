@@ -1,6 +1,19 @@
 require 'rails_helper'
 
 RSpec.describe SiteSetting, type: :model do
+  describe '.instance' do
+    it 'uses Shimizu admin for a new settings row' do
+      expect(described_class.instance.order_notification_emails).to eq([ 'admin@shimizu-technology.com' ])
+    end
+
+    it 'preserves configured notification recipients' do
+      existing = create(:site_setting, order_notification_emails: [ 'recipient@example.com' ])
+
+      expect(described_class.instance).to eq(existing)
+      expect(existing.reload.order_notification_emails).to eq([ 'recipient@example.com' ])
+    end
+  end
+
   describe 'validations' do
     it 'is valid with factory defaults' do
       expect(build(:site_setting)).to be_valid
