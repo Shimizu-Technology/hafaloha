@@ -38,7 +38,7 @@ if settings.store_email.blank?
     store_phone: "+1 (671) 989-3444",
 
     # Order Notifications (admin emails to receive order alerts)
-    order_notification_emails: [ "shimizutechnology@gmail.com" ],
+    order_notification_emails: [ "admin@shimizu-technology.com" ],
 
     # Shipping Origin (for rate calculations)
     shipping_origin_address: {

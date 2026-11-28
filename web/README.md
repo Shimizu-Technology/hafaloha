@@ -370,7 +370,7 @@ All backend calls go through `src/services/api.ts` (Axios instance).
 ## 🤝 Need Help?
 
 - **Issues?** Check troubleshooting sections above
-- **Questions?** Ask Leon (shimizutechnology@gmail.com)
+- **Questions?** Ask Leon (leon@shimizu-technology.com)
 
 ---
 
